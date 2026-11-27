@@ -1,0 +1,6 @@
+[submodule "project-chat-springai-with-MCP-server-v1"]
+	path = project-chat-springai-with-MCP-server-v1
+	url = https://github.com/sebashh26/project-chat-springai-with-MCP-server-v1
+[submodule "project-chat-springai-with-MCP-client-v1"]
+	path = project-chat-springai-with-MCP-client-v1
+	url = https://github.com/sebashh26/project-chat-springai-with-MCP-client-v1
